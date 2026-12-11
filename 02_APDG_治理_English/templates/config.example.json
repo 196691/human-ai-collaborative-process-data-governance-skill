@@ -1,0 +1,21 @@
+{
+  "chat_dir": "",
+  "final_dir": "",
+  "which": "ALL",
+  "out_dir": "",
+  "cut": "later",
+  "params": {
+    "finger_len": 25,
+    "finger_step": 1,
+    "hit_min": 12,
+    "strong": 95,
+    "mid": 80,
+    "weak": 60,
+    "sample_user": 100,
+    "sample_ai_head": 100,
+    "sample_ai_tail": 100,
+    "random_seed": 20261207,
+    "work_break_min": 60,
+    "slice_max": 100
+  }
+}
